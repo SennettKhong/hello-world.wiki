@@ -1,1 +1,6 @@
-Welcome to the hello-world wiki!
+
+***
+**Welcome to Sennett's Data Science Projects & Code repository!**
+
+
+***
